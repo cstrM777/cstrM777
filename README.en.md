@@ -86,6 +86,20 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 ![CSS](https://img.shields.io/badge/CSS-0A1F44?style=for-the-badge&logo=css3&logoColor=00FF41)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0A1F44?style=for-the-badge&logo=javascript&logoColor=00FF41)
 
+![Docker](https://img.shields.io/badge/Docker-0A1F44?style=for-the-badge&logo=docker&logoColor=00FF41)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0A1F44?style=for-the-badge&logo=kubernetes&logoColor=00FF41)
+![MCR](https://img.shields.io/badge/MCR-Microsoft%20Container%20Registry-0A1F44?style=for-the-badge&logo=microsoft&logoColor=00FF41)
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-1E3A8A?style=for-the-badge&logo=microsoftsqlserver&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
+![Oracle](https://img.shields.io/badge/Oracle%20Database-1E3A8A?style=for-the-badge&logo=oracle&logoColor=FFFFFF)
+![DBeaver](https://img.shields.io/badge/DBeaver-1E3A8A?style=for-the-badge&logo=dbeaver&logoColor=FFFFFF)
+
+![Azure](https://img.shields.io/badge/Azure-0A1F44?style=for-the-badge&logo=microsoftazure&logoColor=00FF41)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-0A1F44?style=for-the-badge&logo=microsoftazure&logoColor=00FF41)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0A1F44?style=for-the-badge&logo=microsoftoffice&logoColor=00FF41)
+![Copilot](https://img.shields.io/badge/Copilot-0A1F44?style=for-the-badge&logo=githubcopilot&logoColor=00FF41)
+
 </div>
 
 ---
@@ -110,6 +124,11 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 [✓] SSH Brute-Force investigation (auth.log)
 [✓] Permission auditing (chmod, SUID/SGID)
 [✓] Log correlation via grep, awk, and journalctl
+
+[+] Containers & Orchestration       — Docker, Kubernetes and official images via Microsoft Container Registry (MCR)
+[+] Databases                        — SQL Server, PostgreSQL and Oracle Database, managed with DBeaver
+[+] Microsoft Cloud & Identity       — Azure, Entra ID, Microsoft 365 and Copilot
+
 ```
 
 </td>
