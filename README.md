@@ -214,7 +214,7 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 
 <div align="center">
 
-[![Credly](https://img.shields.io/badge/Credly-Certifica%C3%A7%C3%B5es-00FF41?style=for-the-badge&logo=credly&logoColor=00FF41&labelColor=0A1F44)](https://www.credly.com/users/marcelo-castro.3f35e64b)
+[![Credly](https://img.shields.io/badge/Credly-Certifica%C3%A7%C3%B5es-00FF41?style=for-the-badge&logo=credly&logoColor=00FF41&labelColor=0A1F44)](https://www.credly.com/users/cstrM777)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marcelocastroo-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0A1F44)](https://www.linkedin.com/in/marcelocastroo)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-cstrM777-00FF41?style=for-the-badge&logo=tryhackme&logoColor=00FF41&labelColor=0A1F44)](https://tryhackme.com/p/cstrM777)
 [![BlueTeamLabs](https://img.shields.io/badge/BlueTeamLabs-Perfil-1E3A8A?style=for-the-badge&labelColor=0A1F44)](https://blueteamlabs.online/home/user/30f14ac4388c5f631ebffa)
