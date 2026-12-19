@@ -88,7 +88,7 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 
 ![Docker](https://img.shields.io/badge/Docker-0A1F44?style=for-the-badge&logo=docker&logoColor=00FF41)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0A1F44?style=for-the-badge&logo=kubernetes&logoColor=00FF41)
-![MCR](https://img.shields.io/badge/MCR-Microsoft%20Container%20Registry-0A1F44?style=for-the-badge&logo=microsoft&logoColor=0A1F44)
+![MCR](https://img.shields.io/badge/MCR-Microsoft%20Container%20Registry-0A1F44?style=for-the-badge&labelColor=0D1117&logo=microsoft&logoColor=0A1F44)
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-1E3A8A?style=for-the-badge&logo=microsoftsqlserver&logoColor=FFFFFF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E3A8A?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
