@@ -114,7 +114,7 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 <div align="center">
 <table>
 <tr>
-<td width="50%">
+<td width="100%">
 
 #### 🛡️ Purple Team Lab & Análise Forense Linux
 > Ambiente prático de investigação e defesa construído em **Kali Linux** e **Ubuntu Server** para simulação de incidentes reais.
@@ -125,14 +125,12 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 [✓] Auditoria de permissões (chmod, SUID/SGID)
 [✓] Correlação de logs via grep, awk e journalctl
 
-[+] Containers & Orquestração        — Docker, Kubernetes e imagens oficiais via Microsoft Container Registry (MCR)
-[+] Bancos de Dados                  — SQL Server, PostgreSQL e Oracle Database, administrados via DBeaver
-[+] Cloud & Identidade Microsoft     — Azure, Entra ID, Microsoft 365 e Copilot
-
 ```
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="100%">
 
 #### 🐍 Ferramentas de Segurança em Python
 > Scripts voltados para visibilidade de rede, criptografia e auditoria defensiva.
@@ -148,6 +146,18 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 </tr>
 </table>
 </div>
+
+<div align="center">
+
+#### 🧩 Infraestrutura, Dados & Cloud
+
+</div>
+
+```console
+[+] Containers & Orquestração        — Docker, Kubernetes e imagens oficiais via Microsoft Container Registry (MCR)
+[+] Bancos de Dados                  — SQL Server, PostgreSQL e Oracle Database, administrados via DBeaver
+[+] Cloud & Identidade Microsoft     — Azure, Entra ID, Microsoft 365 e Copilot
+```
 
 ---
 
@@ -260,3 +270,5 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,50:1E3A8A,100:0A1F44&height=130&section=footer&text=%C2%A9%202026%20Marcelo%20Castro%20%E2%80%94%20Todos%20os%20direitos%20reservados&fontSize=16&fontColor=00FF41&fontAlignY=68" alt="rodapé"/>
+
+</div>
