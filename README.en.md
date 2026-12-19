@@ -114,7 +114,7 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 <div align="center">
 <table>
 <tr>
-<td width="50%">
+<td width="100%">
 
 #### 🛡️ Purple Team Lab & Linux Forensics
 > Hands-on investigation and defense environment built on **Kali Linux** and **Ubuntu Server** for real-world incident simulation.
@@ -124,15 +124,12 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 [✓] SSH Brute-Force investigation (auth.log)
 [✓] Permission auditing (chmod, SUID/SGID)
 [✓] Log correlation via grep, awk, and journalctl
-
-[+] Containers & Orchestration       — Docker, Kubernetes and official images via Microsoft Container Registry (MCR)
-[+] Databases                        — SQL Server, PostgreSQL and Oracle Database, managed with DBeaver
-[+] Microsoft Cloud & Identity       — Azure, Entra ID, Microsoft 365 and Copilot
-
 ```
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="100%">
 
 #### 🐍 Python Security Tools
 > Custom scripts focused on network visibility, cryptography, and defensive auditing.
@@ -148,6 +145,18 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 </tr>
 </table>
 </div>
+
+<div align="center">
+
+#### 🧩 Infrastructure, Data & Cloud
+
+</div>
+
+```console
+[+] Containers & Orchestration       — Docker, Kubernetes and official images via Microsoft Container Registry (MCR)
+[+] Databases                        — SQL Server, PostgreSQL and Oracle Database, managed with DBeaver
+[+] Microsoft Cloud & Identity       — Azure, Entra ID, Microsoft 365 and Copilot
+```
 
 ---
 
@@ -256,6 +265,8 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 
 ---
 
-<b/>
-  
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,50:1E3A8A,100:0A1F44&height=130&section=footer&text=%C2%A9%202026%20Marcelo%20Castro%20%E2%80%94%20All%20rights%20reserved&fontSize=16&fontColor=00FF41&fontAlignY=68" alt="footer"/>
+
+</div>
