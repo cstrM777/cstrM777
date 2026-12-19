@@ -256,15 +256,7 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
 
 ---
 
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:1E3A8A,100:0A1F44&height=100&section=footer" alt="rodapé"/>
+<br/>
 
-</div>
-
-
----
-
-<div align="center">
-  <img src="https://demolab.com." alt="Copyright" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,50:1E3A8A,100:0A1F44&height=130&section=footer&text=%C2%A9%202026%20Marcelo%20Castro%20%E2%80%94%20Todos%20os%20direitos%20reservados&fontSize=16&fontColor=00FF41&fontAlignY=68" alt="rodapé"/>
