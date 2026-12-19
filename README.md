@@ -254,6 +254,15 @@ Foco:        SIEM, EDR, Segurança de Redes, GRC (ISO 27001 / LGPD) & Ambientes 
   </picture>
 </a>
 
+---
+
+<div align="center">
+
+![Copyright](https://shields.io_©_2026-Marcelo_Augusto_de_Castro_Silva-blue?style=flat-square)
+![Direitos](https://shields.io)
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:1E3A8A,100:0A1F44&height=100&section=footer" alt="rodapé"/>
 
 </div>
