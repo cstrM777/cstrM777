@@ -201,8 +201,8 @@ Focus:       SIEM, EDR, Network Security, GRC (ISO 27001 / LGPD) & Critical Envi
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=cstrM777&show_icons=true&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41&border_color=1E3A8A" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cstrM777&layout=compact&langs_count=8&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF&border_color=1E3A8A&locale=en&v=3" alt="Top Languages"/>
+<img height="170" src="https://github-readme-stats-cstr-m777.vercel.app/api?username=cstrM777&show_icons=true&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41&ring_color=00FF41&border_color=1E3A8A&v=2" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats-cstr-m777.vercel.app/api/top-langs/?username=cstrM777&layout=compact&langs_count=8&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF&border_color=1E3A8A&v=2" alt="Top Languages"/>
 
 <br/><br/>
 
